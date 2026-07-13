@@ -20,7 +20,7 @@ contract FemiiTokenTest is Test {
         );
     }
     /* DEPLOYMENT */
-    function testInitialSupplyMintedToOwner() public{
+    function testInitialSupplyMintedToOwner() public view{
         uint256 expectedSupply = INITIAL_SUPPLY * 10 ** token.decimals();
         assertEq(token.totalSupply(), expectedSupply);
         assertEq(token.balanceOf(owner), expectedSupply);
